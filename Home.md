@@ -1,5 +1,4 @@
 Welcome to the Sic_Assembler_Emulator wiki!
-<span>Basic structure of ASSEMBLER</span> ![image](asm.png)
 
 <span>Simplified Instructional Computer </span>
 
@@ -141,9 +140,6 @@ code**,**register contents** and **memory dump**.
 
 <span>Simulator in Action</span>
 
-![Final GUI Version of SIC Simulator simulating addition of TWO
-numbers](SOS.png)
+![](https://camo.githubusercontent.com/fb32beb8a2be9bb4dacd9156d5bb86e03f80c28e/68747470733a2f2f7332312e706f7374696d672e6f72672f6733666c347263346e2f656d61696c2e6a7067)
 
-<span>String Reversal</span>
-
-![String Reversal](STRING_REVERSE.png)
+* Final Slide deck for presentation available [here](https://raw.githubusercontent.com/vntkumar8/Sic_Assembler_Emulator/master/SIC-Assembler-Simulator/Readme%20(2).pdf)
